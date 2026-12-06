@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CIS-210 Portfolio</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, Helvetica, sans-serif;
+        background-color: #f2f2f2;
+        color: #333;
+        line-height: 1.6;
+      }
+
+      header {
+        background: linear-gradient(to right, #255f9b, #3f9d5a);
+        color: white;
+        text-align: center;
+        padding: 40px 20px;
+      }
+
+      header h1 {
+        font-size: 2.5em;
+      }
+
+      header p {
+        font-style: italic;
+        margin-top: 10px;
+      }
+
+      .container {
+        width: 80%;
+        max-width: 1000px;
+        margin: 25px auto;
+      }
+
+      section {
+        background-color: white;
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 8px;
+        box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+      }
+
+      section h2 {
+        color: #2f7d4f;
+        border-bottom: 3px solid #2f7d4f;
+        padding-bottom: 10px;
+        margin-bottom: 15px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+      }
+
+      th {
+        background-color: #235a92;
+        color: white;
+        padding: 12px;
+        text-align: left;
+      }
+
+      td {
+        border: 1px solid #ddd;
+        padding: 12px;
+      }
+
+      tr:nth-child(even) {
+        background-color: #f9f9f9;
+      }
+
+      a {
+        color: #235a92;
+        text-decoration: none;
+        font-weight: bold;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .skills-list {
+        list-style: none;
+        width: 75%;
+        margin: auto;
+      }
+
+      .skills-list li {
+        background-color: #f8f8f8;
+        margin: 8px 0;
+        padding: 12px;
+        border-left: 4px solid #2f9e62;
+      }
+
+      footer {
+        background-color: #222;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 30px;
+      }
+
+      footer a {
+        color: #6db3ff;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <header>
+      <h1>Trang Parrett</h1>
+      <p>CIS-210 Web Design Portfolio</p>
+    </header>
+
+    <div class="container">
+
+      <section>
+        <h2>About Me</h2>
+
+        <p>
+          Hello! I'm Trang Parrett, a student at Bay College learning web development.
+          This portfolio showcases the projects I've completed throughout CIS-210:
+          Webpage Design & Structure.
+        </p>
+
+        <br>
+
+        <p>
+          Through this course, I've learned how to create well-structured HTML
+          documents, style them with CSS, work with tables and forms, and use
+          advanced selectors to create professional-looking websites.
+        </p>
+      </section>
+
+      <section>
+        <h2>My Course Projects</h2>
+
+        <p>
+          Below are the projects I completed throughout the semester.
+          Click "View Project" to see each one.
+        </p>
+
+        <table>
+          <tr>
+            <th>Project Name</th>
+            <th>Description</th>
+            <th>Technologies Used</th>
+            <th>Link</th>
+          </tr>
+
+          <tr>
+            <td>Contact Form</td>
+            <td>A functional contact form with validation and styling.</td>
+            <td>HTML Forms, Validation, CSS</td>
+            <td><a href="contact.html">View Project</a></td>
+          </tr>
+
+          <tr>
+            <td>Travel</td>
+            <td>Welcome to Carmel by The Sea, California!</td>
+            <td>HTML, CSS, Web Browser (Used to test and view the website), Images</td>
+            <td><a href="https://trangparrett-vn.github.io/Travel/">View Project</a></td>
+          </tr>
+
+          <tr>
+            <td>Travel Blog</td>
+            <td>Let's Explore Japan Together!</td>
+            <td>Semantic HTML, CSS Layout</td>
+            <td><a href="https://trangparrett-vn.github.io/Travel-Blog/">View Project</a></td>
+          </tr>
+
+          <tr>
+            <td>Tech Insights</td>
+            <td>Welcome to Tech Insights, your destination for the latest technology news,product reviews, cybersecurity updates, and emerging trends.</td>
+            <td>Styling HTML, Tables, CSS Box Model, Layout Techniques Typography and Color Theory in Web Design</td>
+            <td><a href="https://trangparrett-vn.github.io/Tech-Insights/">View Project</a></td>
+          </tr>
+
+          <tr>
+            <td>The Future of Artificial Intelligence</td>
+            <td>The Future of Artificial Intelligence explores how AI will transform industries, improve everyday life, and drive innovation in the years ahead.</td>
+            <td>Creating Clean, Valid, and Easy-to-Read Web Pages</td>
+            <td><a href="https://trangparrett-vn.github.io/The-Future-of-Artificial-Intelligence/">View Project</a></td>
+          </tr>
+
+        </table>
+      </section>
+
+      <section>
+        <h2>Skills I've Learned</h2>
+
+        <p>Throughout CIS-210, I've developed proficiency in the following skills:</p>
+
+        <ul class="skills-list">
+          <li>✓ HTML5 Semantic Elements (header, nav, main, section, article, footer)</li>
+          <li>✓ CSS Advanced Selectors</li>
+          <li>✓ Creating and Styling HTML Tables</li>
+          <li>✓ Building Accessible HTML Forms</li>
+          <li>✓ Integrating Audio and Video with HTML5</li>
+          <li>✓ CSS Box Model and Layout Techniques</li>
+          <li>✓ Typography and Color Theory in Web Design</li>
+          <li>✓ Writing Clean, Valid, and Semantic HTML Code</li>
+        </ul>
+      </section>
+
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Trang Parrett | CIS-210 Portfolio</p>
+      <p>Email: <a href="mailto:@email.com">trang.parrett@baycollege.edu</a></p>
+    </footer>
+
+  </body>
+
+</html>

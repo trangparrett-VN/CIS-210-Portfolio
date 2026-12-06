@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact Form Project</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f4f4;
+        margin: 0;
+        padding: 20px;
+    }
+
+    .container {
+        max-width: 700px;
+        margin: auto;
+        background-color: white;
+        padding: 30px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,.1);
+    }
+
+    h1 {
+        text-align: center;
+        color: #2c6f4e;
+    }
+
+    .intro {
+        background: #e9f4ff;
+        border-left: 4px solid #0066cc;
+        padding: 15px;
+        margin-bottom: 20px;
+    }
+
+    .form-group {
+        margin-bottom: 15px;
+    }
+
+    label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 5px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    select,
+    textarea {
+        width: 100%;
+        padding: 10px;
+        border: 1px solid #ccc;
+        border-radius: 4px;
+    }
+
+    textarea {
+        resize: vertical;
+        height: 120px;
+    }
+
+    .radio-group,
+    .checkbox-group {
+        margin-top: 8px;
+    }
+
+    .radio-group label,
+    .checkbox-group label {
+        display: inline-block;
+        margin-right: 15px;
+        font-weight: normal;
+    }
+
+    .submit-btn {
+        width: 100%;
+        background-color: #2f7d4f;
+        color: white;
+        border: none;
+        padding: 12px;
+        font-size: 16px;
+        cursor: pointer;
+        border-radius: 4px;
+    }
+
+    .submit-btn:hover {
+        background-color: #23633d;
+    }
+
+    footer {
+        text-align: center;
+        margin-top: 20px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Contact Form Project</h1>
+
+    <div class="intro">
+        <strong>Demonstrated Skills:</strong>
+        <ul>
+            <li>Required field validation</li>
+            <li>Input types and accessibility features</li>
+            <li>Radio buttons and checkboxes</li>
+            <li>Drop-down menus</li>
+            <li>Textarea input</li>
+            <li>Professional form styling</li>
+        </ul>
+    </div>
+
+    <form action="#" method="post">
+
+        <div class="form-group">
+            <label for="fullname">Full Name *</label>
+            <input type="text" id="fullname" name="fullname"
+                   placeholder="Enter your full name" required>
+        </div>
+
+        <div class="form-group">
+            <label for="email">Email Address *</label>
+            <input type="email" id="email" name="email"
+                   placeholder="your.email@example.com" required>
+        </div>
+
+        <div class="form-group">
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="(123) 456-7890">
+        </div>
+
+        <div class="form-group">
+            <label for="subject">Subject *</label>
+            <select id="subject" name="subject" required>
+                <option value="">-- Please Select --</option>
+                <option>General Inquiry</option>
+                <option>Web Design</option>
+                <option>Web Development</option>
+                <option>Technical Support</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Preferred Contact Method *</label>
+
+            <div class="radio-group">
+                <input type="radio" id="emailContact"
+                       name="contactMethod" required>
+                <label for="emailContact">Email</label>
+
+                <input type="radio" id="phoneContact"
+                       name="contactMethod">
+                <label for="phoneContact">Phone</label>
+
+                <input type="radio" id="eitherContact"
+                       name="contactMethod">
+                <label for="eitherContact">Either</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label>Areas of Interest</label>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="webdesign">
+                <label for="webdesign">Web Design</label>
+
+                <input type="checkbox" id="webdev">
+                <label for="webdev">Web Development</label>
+
+                <input type="checkbox" id="frontend">
+                <label for="frontend">Frontend Development</label>
+
+                <input type="checkbox" id="backend">
+                <label for="backend">Backend Development</label>
+
+                <input type="checkbox" id="uiux">
+                <label for="uiux">UI/UX Design</label>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="message">Message *</label>
+
+            <textarea id="message" name="message"
+                placeholder="Type your message here..."
+                required></textarea>
+        </div>
+
+        <div class="form-group">
+            <input type="checkbox" id="newsletter">
+            <label for="newsletter">
+                Subscribe to newsletter for updates and tips
+            </label>
+        </div>
+
+        <button type="submit" class="submit-btn">
+            Send Message
+        </button>
+
+    </form>
+
+    <footer>
+        <p>
+            <a href="index.html">← Return to Portfolio</a>
+        </p>
+    </footer>
+
+</div>
+
+</body>
+</html>
